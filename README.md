@@ -15,6 +15,7 @@
 | 主题 | 内容 |
 | --- | --- |
 | [技术文档](preferences/technical-writing.md) | 中文技术表达、章节结构、表格、排障说明和面试摘要。 |
+| [学习笔记与领域概要](preferences/learning-notes.md) | 领域笔记的定位、分层顺序、术语、可删标记和表达结构。 |
 
 ## 什么时候提交和推送
 

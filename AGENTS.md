@@ -4,6 +4,7 @@
 
 - 先看当前任务的明确要求，再通过 [README](README.md) 查找适用的主题。技术文档任务读取 [技术文档规则](preferences/technical-writing.md)。
 - 将这里的规则作为长期默认偏好。用户对当前任务另有说明时，按当前说明执行。
+- 学习类和面试用技术文档，写完初稿后按[交付前自检](preferences/technical-writing.md#交付前自检)顺读检查，发现问题先修正文。
 
 ## 更新规则时
 
